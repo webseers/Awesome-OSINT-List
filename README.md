@@ -1241,6 +1241,7 @@ It takes a 'snapshot' of a webpage that will always be online even if the origin
 - [TikTok Hashtags](https://www.tiktok.com/hashtag/) - Tool for generating TikTok hashtags.
 - [TikTok Transcript by LurkAPI](https://lurkapi.com/free-tools/tiktok-transcript) - Get every word said in a public TikTok video from its captions, with timestamps, as text or an .srt file. Free, 5 tries a day without signup; runs on the paid LurkAPI API.
 - [Tokvid](https://tokvid.com/) - Tool for downloading TikTok videos.
+- [TTAnon](https://ttanon.com/) - Web tool for viewing public TikTok profiles, downloading videos, and checking creation dates, follower history, metadata, transcripts, and CSV exports without login.
 - [TubeHi](https://www.tubehi.com/) - Tool for analyzing TikTok and YouTube content.
 
 <br>
